@@ -49,7 +49,7 @@ p{margin:0}
 
 /* ---------- герой ---------- */
 .hero{position:relative;background:var(--ink);color:#fff;overflow:hidden}
-.hero::before{content:'';position:absolute;left:-10%;top:-40%;width:60vw;height:60vw;background:radial-gradient(circle,rgba(123,77,255,.32),transparent 62%);pointer-events:none}
+.hero::before{content:'';position:absolute;left:-10%;top:-40%;width:60vw;height:60vw;background:radial-gradient(circle,rgba(242,213,10,.28),transparent 62%);pointer-events:none}
 .hero-in{display:grid;grid-template-columns:1.05fr .95fr;min-height:0;align-items:stretch;position:relative;z-index:2}
 .hero-txt{display:flex;flex-direction:column;justify-content:center;padding:clamp(28px,3.6vw,46px) clamp(18px,3vw,40px) clamp(28px,3.6vw,44px) 0}
 .kick{display:inline-flex;align-items:center;gap:9px;font-family:var(--disp);font-weight:700;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--violet-l)}
@@ -162,7 +162,7 @@ p{margin:0}
 
 /* шапка внутренней страницы */
 .page-head{position:relative;background:var(--ink);color:#fff;padding:clamp(38px,5.5vw,72px) 0 clamp(32px,4vw,50px);overflow:hidden;border-bottom:1px solid var(--line-w)}
-.page-head::before{content:'';position:absolute;right:-8%;top:-60%;width:46vw;height:46vw;background:radial-gradient(circle,rgba(123,77,255,.3),transparent 60%);pointer-events:none}
+.page-head::before{content:'';position:absolute;right:-8%;top:-60%;width:46vw;height:46vw;background:radial-gradient(circle,rgba(242,213,10,.26),transparent 60%);pointer-events:none}
 .page-head .wrap{position:relative;z-index:2}
 .page-head h1{font-size:clamp(1.7rem,3.9vw,3rem);margin-top:12px;letter-spacing:-.03em}
 .page-head h1 span{color:var(--violet-l)}
