@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://99sitefast-ai.github.io/baryas-septik-stolbtsy/</loc><priority>1.0</priority></url>
-  <url><loc>https://99sitefast-ai.github.io/baryas-septik-stolbtsy/septik.html</loc><priority>0.9</priority></url>
-  <url><loc>https://99sitefast-ai.github.io/baryas-septik-stolbtsy/kolca.html</loc><priority>0.9</priority></url>
-  <url><loc>https://99sitefast-ai.github.io/baryas-septik-stolbtsy/kopka.html</loc><priority>0.8</priority></url>
-  <url><loc>https://99sitefast-ai.github.io/baryas-septik-stolbtsy/kak-rabotaem.html</loc><priority>0.8</priority></url>
-  <url><loc>https://99sitefast-ai.github.io/baryas-septik-stolbtsy/kontakty.html</loc><priority>0.7</priority></url>
+  <url><loc>https://99sitefast-ai.github.io/baryas-septik-stolbtsy/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://99sitefast-ai.github.io/baryas-septik-stolbtsy/kak-rabotaem.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://99sitefast-ai.github.io/baryas-septik-stolbtsy/kontakty.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://99sitefast-ai.github.io/baryas-septik-stolbtsy/septik.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://99sitefast-ai.github.io/baryas-septik-stolbtsy/kolca.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://99sitefast-ai.github.io/baryas-septik-stolbtsy/kopka.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://99sitefast-ai.github.io/baryas-septik-stolbtsy/burenie-skvazhin.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://99sitefast-ai.github.io/baryas-septik-stolbtsy/obustroystvo-skvazhiny.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://99sitefast-ai.github.io/baryas-septik-stolbtsy/vodoprovod.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://99sitefast-ai.github.io/baryas-septik-stolbtsy/kanalizaciya.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://99sitefast-ai.github.io/baryas-septik-stolbtsy/santekhnicheskie-raboty.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://99sitefast-ai.github.io/baryas-septik-stolbtsy/otoplenie.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

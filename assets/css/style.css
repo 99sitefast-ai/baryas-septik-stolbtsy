@@ -271,3 +271,21 @@ p{margin:0}
 .foot a:hover{color:var(--mint)}
 .row{border-bottom:1px solid var(--line)}
 .row .t{font-weight:800}
+
+/* ---------- выпадающее меню услуг ---------- */
+.nav a.on{color:#fff;border-color:var(--mint)}
+.nav-d{position:relative}
+.nav-dt{display:inline-block;padding:6px 0;border-bottom:2px solid transparent;color:rgba(255,255,255,.8);cursor:pointer;transition:.2s}
+.nav-d:hover .nav-dt,.nav-d:focus-within .nav-dt{color:#fff;border-color:var(--mint)}
+.nav-dm{position:absolute;top:calc(100% + 8px);left:-16px;min-width:276px;display:none;background:#0B2B2A;border:1px solid var(--line-w);border-radius:var(--r);padding:8px;box-shadow:0 22px 44px rgba(0,0,0,.45);z-index:90}
+.nav-d:hover .nav-dm,.nav-d:focus-within .nav-dm{display:block}
+.nav-dm a{display:block;padding:10px 12px;font-size:14px;color:rgba(255,255,255,.82);border:0;border-radius:3px;white-space:nowrap}
+.nav-dm a:hover{background:rgba(255,255,255,.08);color:#fff;border:0}
+.nav-dm a.on{background:rgba(242,213,10,.12);color:var(--mint)}
+.foot-grid{grid-template-columns:1.5fr 1.05fr .85fr 1fr}
+@media (max-width:1080px){
+  .nav-open .nav-dt{display:none}
+  .nav-open .nav-dm{display:block;position:static;min-width:0;padding:0;border:0;background:transparent;box-shadow:none}
+  .nav-open .nav-dm a{font-family:var(--disp);font-weight:600;font-size:16px;padding:12px 0;border-bottom:1px solid var(--line-w);border-radius:0;color:#fff;white-space:normal}
+  .nav-open .nav-dm a.on{color:var(--mint)}
+}
